@@ -16,7 +16,7 @@ An automatic two-component cocktail dispenser, based on RP2040 and two diaphragm
 | -------------- | ----------------------------------------------------- |
 | CAD/           | STEP models for printing                              |
 | Documentation/ | User manuals (English and Russian), assembly drawings |
-| Firmware/      | Platformio project                                    |
+| Firmware/      | Spaghetti-style platformio project                    |
 | Images/        | Images                                                |
 
 ## Bill of Materials (BOM)
