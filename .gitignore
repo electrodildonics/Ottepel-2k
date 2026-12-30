@@ -1,0 +1,29 @@
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.BIN/
+
+# macOS system files (in case contributors use Mac)
+.DS_Store
+
+# IDE & Firmware build artifacts (Arduino / PlatformIO / VS Code)
+.pio/
+.vscode/
+build/
+*.hex
+*.bin
+*.elf
+*.uf2
+*.map
+
+# CAD temporary files, backups & locks (SolidWorks / Fusion 360 / Inventor)
+*.bak
+*.tmp
+*.lck
+*.lock
+*.SLDPRT
+*.SLDASM
+~$*
+~*
+OldVersions/
