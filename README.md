@@ -1,5 +1,7 @@
 # Ottepel-2K
 
+![pic](Images/0.jpg)
+
 *Ottepel (Оттепель) — “Thaw” in English.*
 An automatic two-component cocktail dispenser, based on RP2040 and two diaphragm pumps. Fully operational. Documented somewhat beyond what the application strictly requires.
 
